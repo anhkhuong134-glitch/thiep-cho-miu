@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Miu ơi, có thư nè 🐾</title>
+<meta name="description" content="Một chiếc thiệp năm mới nhỏ xinh gửi Miu">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Be Vietnam Pro",system-ui,sans-serif;color:#5b3542;background:radial-gradient(circle at 15% 10%,#fff 0 8%,transparent 28%),radial-gradient(circle at 88% 18%,#ffe3ee 0 10%,transparent 32%),linear-gradient(160deg,#fff7ef,#ffeef4 55%,#eef7ff);min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.35;background-image:radial-gradient(#f3a8bf 1.2px,transparent 1.3px),radial-gradient(#f6c177 1px,transparent 1.1px);background-size:54px 54px,82px 82px;background-position:0 0,22px 30px}
+.wrap{position:relative;max-width:760px;margin:auto;padding:28px 18px 70px}
+.badge{display:inline-flex;gap:8px;align-items:center;background:#fff;border:2px solid #ffd3df;color:#c64d72;font-weight:700;border-radius:999px;padding:8px 14px;box-shadow:0 8px 24px #e58aa52b}
+h1{font-family:"Baloo 2",cursive;font-size:clamp(44px,10vw,82px);line-height:.95;margin:22px 0 10px;color:#74324a}h1 span{color:#ef6f9c}
+.lead{font-size:clamp(16px,3.6vw,20px);line-height:1.65;max-width:620px}
+.kao{font-size:clamp(28px,7vw,46px);letter-spacing:1px;margin:18px 0}
+.btn{border:0;cursor:pointer;font:inherit;font-weight:800;border-radius:999px;padding:15px 24px;background:linear-gradient(135deg,#ff7da8,#ffb36b);color:#fff;box-shadow:0 14px 30px #ef6f9c55;transition:.2s}.btn:hover{transform:translateY(-2px) scale(1.02)}.btn:active{transform:scale(.98)}
+.ghost{background:#fff;color:#c64d72;border:2px solid #ffc7d7;box-shadow:none}
+.card{background:#ffffffd9;backdrop-filter:blur(8px);border:2px solid #ffe0e9;border-radius:32px;padding:26px;box-shadow:0 24px 60px #d96b8d26;margin-top:26px}
+.hidden{display:none!important}
+.progress{display:flex;justify-content:space-between;align-items:center;gap:12px;font-weight:700;color:#a14a66}
+.bar{height:12px;background:#ffe4ec;border-radius:99px;overflow:hidden;margin:12px 0 6px}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ff7da8,#ffb36b);border-radius:99px;transition:.5s}
+.trail{position:relative;min-height:430px;margin-top:10px}
+.trail:before{content:"";position:absolute;inset:18px 48px;border-left:4px dashed #f4b6c9;border-radius:50%;transform:rotate(4deg);opacity:.7}
+.paw{position:absolute;width:74px;height:74px;border-radius:50%;border:3px solid #ffc7d7;background:#fff;font-size:34px;cursor:pointer;box-shadow:0 12px 26px #d96b8d2e;transition:.25s}.paw:hover{transform:scale(1.08) rotate(-5deg)}
+.paw.locked{opacity:.38;filter:grayscale(.4);cursor:not-allowed}.paw.done{background:#ffe7ef;border-color:#ff8fb2;transform:rotate(-8deg)}
+.paw:nth-child(1){left:4%;top:8px}.paw:nth-child(2){right:8%;top:78px}.paw:nth-child(3){left:16%;top:164px}.paw:nth-child(4){right:18%;top:248px}.paw:nth-child(5){left:38%;top:338px}
+.wish{min-height:118px;background:#fff7fa;border:2px dashed #f3a8bf;border-radius:24px;padding:20px;font-size:18px;line-height:1.65}.wish b{color:#c64d72}
+.letter{background:linear-gradient(#fff,#fffaf3);border-radius:30px;padding:30px 26px;border:2px solid #ffe0b8;box-shadow:0 24px 60px #d99a5b26;line-height:1.8;font-size:17px}
+.letter h2{font-family:"Baloo 2",cursive;font-size:clamp(34px,8vw,54px);line-height:1.05;margin:4px 0 14px;color:#74324a}
+.sign{text-align:right;font-weight:700;color:#c64d72}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:18px}
+.mini{background:#fff;border:2px solid #ffe0e9;border-radius:24px;padding:18px;text-align:center}.mini strong{display:block;font-family:"Baloo 2";font-size:30px;color:#ef6f9c}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.cat{position:fixed;right:16px;bottom:14px;z-index:5;background:#fff;border:2px solid #ffc7d7;border-radius:999px;padding:10px 14px;font-weight:800;box-shadow:0 14px 34px #d96b8d33;cursor:pointer;animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-7px) rotate(-2deg)}}
+.heart{position:fixed;z-index:9;pointer-events:none;font-size:24px;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(340deg);opacity:0}}
+.toast{position:fixed;left:50%;bottom:84px;transform:translate(-50%,20px);background:#74324a;color:#fff;padding:12px 18px;border-radius:999px;font-weight:700;opacity:0;pointer-events:none;transition:.3s;z-index:10}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:560px){.trail{min-height:400px}.paw{width:64px;height:64px;font-size:29px}.card{padding:20px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<span class="badge">🐾 thư này chỉ gửi cho một người</span>
+<h1>Miu ơi,<br><span>có thư nè!</span></h1>
+<p class="lead">Không phải thiệp đỏ rực, không pháo hoa ầm ĩ đâu. Chỉ là một bé mèo nhỏ dẫn Miu đi qua vài dấu chân, rồi mở một lời chúc năm mới được gói riêng cho Miu.</p>
+<div class="kao">(っ－＿－)っ ♡ o(｀ω´ )o</div>
+<button class="btn" id="start">Đi theo dấu chân mèo 🐾</button>
+
+<section class="card hidden" id="game">
+<div class="progress"><span>Hành trình của Miu</span><span id="count">0/5 dấu chân</span></div>
+<div class="bar"><i id="bar"></i></div>
+<div class="trail" id="trail"></div>
+<div class="wish" id="wish">Bấm vào dấu chân đầu tiên đang sáng lên nhé. Mỗi dấu chân là một điều ước nhỏ, mở đủ 5 cái sẽ thấy thư cuối. ✨</div>
+</section>
+
+<section class="hidden" id="final">
+<div class="letter">
+<div class="badge">💌 thư mở rồi nè</div>
+<h2>Chúc Miu một năm mới thật dịu dàng</h2>
+<p>Miu nè, năm mới chúc Miu luôn khỏe, ngủ ngon, ăn ngon, cười nhiều hơn một chút và bớt phải lo những chuyện không đáng.</p>
+<p>Chúc những việc Miu đang cố gắng sẽ dần có kết quả, những người ở cạnh Miu đều tử tế, còn những ngày mệt mỏi thì chỉ ghé qua thật ngắn thôi.</p>
+<p>Nếu năm mới có lúc nào thấy chán, cứ nhớ là vẫn có một người bạn ở đây, sẵn sàng nghe Miu kể chuyện linh tinh, hoặc đơn giản là gửi một cái meme cho Miu cười.</p>
+<p><b>Chúc mừng năm mới, Miu.</b> Mong 2027 đối xử với Miu thật nhẹ nhàng, như cách Miu xứng đáng được đối xử vậy. 🌸</p>
+<p class="sign">— Tuấn Anh 🐾</p>
+</div>
+<div class="grid">
+<div class="mini"><strong id="days">--</strong>ngày tới giao thừa</div>
+<div class="mini"><strong>5/5</strong>dấu chân đã mở</div>
+<div class="mini"><strong>100%</strong>thư này dành cho Miu</div>
+</div>
+<div class="actions">
+<button class="btn" id="fortune">Rút quẻ đầu năm 🎋</button>
+<button class="btn ghost" id="hearts">Thả tim 💖</button>
+<button class="btn ghost" id="share">Chia sẻ thiệp</button>
+</div>
+<div class="wish hidden" id="fortuneBox" style="margin-top:16px"></div>
+</section>
+</main>
+<button class="cat" id="cat">🐱 Miu meo meo</button>
+<div class="toast" id="toast"></div>
+<script>
+const wishes=[
+"<b>Dấu chân 1 · Sức khỏe:</b> Chúc Miu năm mới khỏe re, ít ốm vặt, ngủ một giấc là nạp đầy pin.",
+"<b>Dấu chân 2 · Niềm vui:</b> Chúc Miu gặp nhiều chuyện nhỏ xinh khiến tự nhiên bật cười giữa ngày.",
+"<b>Dấu chân 3 · May mắn:</b> Chúc Miu đi đâu cũng gặp người tốt, làm gì cũng có chút may mắn đứng về phía mình.",
+"<b>Dấu chân 4 · Bình yên:</b> Chúc đầu óc Miu nhẹ hơn, lòng yên hơn, chuyện buồn thì mau qua như mây.",
+"<b>Dấu chân 5 · Điều ước:</b> Điều Miu thầm mong nhất, mong năm nay sẽ tiến gần thêm một bước thật rõ ràng."
+];
+const fortunes=["Quẻ nói: năm nay Miu cười nhiều thì vận may tự tìm tới.","Quẻ nói: một tin vui nhỏ đang trên đường tới chỗ Miu.","Quẻ nói: cứ dịu dàng với bản thân, mọi chuyện sẽ mềm lại.","Quẻ nói: năm nay hợp ăn ngon, ngủ ngon và gặp người tử tế.","Quẻ nói: điều Miu chờ đợi sẽ đến vào lúc Miu không ngờ nhất."];
+let step=0;
+const trail=document.getElementById('trail'),wish=document.getElementById('wish');
+wishes.forEach((w,i)=>{const b=document.createElement('button');b.className='paw'+(i?' locked':'');b.textContent='🐾';b.setAttribute('aria-label','Dấu chân '+(i+1));b.onclick=()=>openWish(i,b);trail.appendChild(b)});
+document.getElementById('start').onclick=()=>{document.getElementById('game').classList.remove('hidden');document.getElementById('game').scrollIntoView({behavior:'smooth'});burst(14)};
+function openWish(i,b){if(i!==step){toast(i<step?'Dấu chân này Miu mở rồi nè 🐾':'Đi từng dấu chân một thôi Miu ơi');return}wish.innerHTML=wishes[i];b.classList.add('done');b.textContent='💗';step++;document.getElementById('count').textContent=step+'/5 dấu chân';document.getElementById('bar').style.width=(step*20)+'%';burst(10);const next=trail.children[step];if(next)next.classList.remove('locked');if(step===5)setTimeout(showFinal,700)}
+function showFinal(){const f=document.getElementById('final');f.classList.remove('hidden');f.scrollIntoView({behavior:'smooth'});burst(42);toast('Mở đủ rồi, thư của Miu nè 💌')}
+function burst(n){const icons=['💗','🌸','✨','🐾','💖'];for(let i=0;i<n;i++){const s=document.createElement('span');s.className='heart';s.textContent=icons[Math.floor(Math.random()*icons.length)];s.style.left=Math.random()*100+'vw';s.style.top='-40px';s.style.animationDuration=(2.4+Math.random()*2.4)+'s';document.body.appendChild(s);setTimeout(()=>s.remove(),5200)}}
+let toastTimer;function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),2600)}
+document.getElementById('cat').onclick=()=>{toast('Meo! Miu được chúc năm mới vui vẻ nha 🐱');burst(8)};
+document.getElementById('hearts').onclick=()=>burst(36);
+document.getElementById('fortune').onclick=()=>{const box=document.getElementById('fortuneBox');box.classList.remove('hidden');box.innerHTML='<b>Quẻ của Miu:</b> '+fortunes[Math.floor(Math.random()*fortunes.length)]};
+document.getElementById('share').onclick=async()=>{const data={title:'Miu ơi, có thư nè 🐾',text:'Một chiếc thiệp năm mới nhỏ xinh gửi Miu',url:location.href};try{if(navigator.share)await navigator.share(data);else{await navigator.clipboard.writeText(location.href);toast('Đã copy link thiệp rồi nè')}}catch(e){}};
+const tet=new Date('2027-02-06T00:00:00+07:00');const days=Math.max(0,Math.ceil((tet-Date.now())/86400000));document.getElementById('days').textContent=days;
+</script>
+</body>
+</html>
